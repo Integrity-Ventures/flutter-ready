@@ -2,6 +2,8 @@ import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_router/jaspr_router.dart';
 
+import '../components/deadlines_panel.dart';
+import '../components/headline_panel.dart';
 import '../components/hero.dart';
 import '../components/hireflutter_cta.dart';
 import '../components/status_chip.dart';
@@ -22,10 +24,12 @@ class PluginPage extends StatelessComponent {
   Component build(BuildContext context) {
     final swiftPm = swiftPmStatus(plugin);
     final alignment = alignmentStatus(plugin);
+    final deadlines = readDeadlines();
+    final today = snapshotDate();
 
     return section(classes: 'plugin-page', [
       Document.head(meta: {'description': '${swiftPmEvidence(plugin)} ${alignmentEvidence(plugin)}'}),
-      Hero(subtitle: 'Is ${plugin.name} ready for CocoaPods going read-only and Play’s API 36?'),
+      Hero(subtitle: 'Is ${plugin.name} ready for ${cocoaPodsQuestionClause(deadlines, today)} and Play’s API 36?'),
       Link(to: '/', child: .text('← Back to the board')),
       h1([.text(plugin.name)]),
       p(classes: 'meta', [
@@ -59,7 +63,7 @@ class PluginPage extends StatelessComponent {
       section(classes: 'evidence-section', [
         h2([
           StatusChip(status: swiftPm, nativeIos: plugin.swiftpm.nativeIos),
-          .text(' SwiftPM (CocoaPods goes read-only 2 December 2026)'),
+          .text(' ${swiftPmColumnHeader(deadlines, today)}'),
         ]),
         p([.text(swiftPmEvidence(plugin))]),
         ul([

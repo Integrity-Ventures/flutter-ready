@@ -30,7 +30,12 @@ class IndexPage extends AsyncStatelessComponent {
 
     return div(classes: 'index-page', [
       Hero(
-        subtitle: headlineText(blocked: blocked, totalPlugins: snapshot.plugins.length),
+        subtitle: headlineSentence(
+          blockedCount: blocked.length,
+          totalPlugins: snapshot.plugins.length,
+          deadlines: deadlines,
+          today: snapshotDate(),
+        ),
       ),
       HeadlinePanel(blocked: blocked, counts: counts),
       DeadlinesPanel(deadlines: deadlines),
