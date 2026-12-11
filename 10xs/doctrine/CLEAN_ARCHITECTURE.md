@@ -95,3 +95,5 @@ Phase 1: All files comply with 200-line hard limit
 Phase 2: Most files target 100-line preferred zone
 Phase 3: Excellence — files at 50 lines, single responsibility
 ```
+
+<!-- 10xs-limits: file-hard=200 file-target=100 function=50 -->
