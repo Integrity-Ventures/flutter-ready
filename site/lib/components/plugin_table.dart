@@ -5,6 +5,8 @@ import 'package:jaspr_router/jaspr_router.dart';
 import '../constants/theme.dart';
 import '../data/board.dart';
 import '../data/grading.dart';
+import 'deadlines_panel.dart';
+import 'headline_panel.dart';
 import 'hireflutter_cta.dart';
 import 'status_chip.dart';
 
@@ -35,7 +37,7 @@ class PluginTable extends StatelessComponent {
               th([.text('Plugin')]),
               th([.text('Downloads (30d)')]),
               th([.text('Version')]),
-              th([.text('SwiftPM (CocoaPods read-only 2 Dec 2026)')]),
+              th([.text(swiftPmColumnHeader(readDeadlines(), snapshotDate()))]),
               th([.text('16 KB alignment')]),
               th([.text('Android (facts only)')]),
             ]),

@@ -10,6 +10,8 @@ import 'package:jaspr/server.dart';
 
 // Imports the [App] component.
 import 'app.dart';
+import 'components/deadlines_panel.dart';
+import 'components/headline_panel.dart';
 import 'constants/theme.dart';
 
 // This file is generated automatically by Jaspr, do not remove or edit.
@@ -30,8 +32,8 @@ void main() {
       title: 'Flutter Ready',
       meta: {
         'description':
-            'Is your Flutter plugin ready for CocoaPods going read-only and Play\'s API 36 and '
-            '16 KB alignment rules?',
+            'Is your Flutter plugin ready for ${cocoaPodsQuestionClause(readDeadlines(), snapshotDate())} '
+            'and Play\'s API 36 and 16 KB alignment rules?',
       },
       styles: [
         // Special import rule to include to another css file. One web font
