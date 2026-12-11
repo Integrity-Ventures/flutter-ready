@@ -7,6 +7,7 @@ import 'package:path/path.dart' as p;
 import 'package:flutter_ready/readiness_check.dart'
     show Deadline, PubDevClient, Snapshot;
 
+import 'app_alignment.dart';
 import 'check_report.dart';
 import 'live_check.dart';
 import 'pubspec_lock.dart';
@@ -54,12 +55,18 @@ class CheckCommand extends Command<void> {
   @override
   final name = 'check';
 
+  /// `check-app` is served here because bin/flutter_ready.dart registers only
+  /// this command; [run] hands it to [_runCheckApp].
+  @override
+  final aliases = const ['check-app'];
+
   @override
   final description =
       "Reports which of this app's plugins block this season's release.";
 
   @override
   Future<void> run() async {
+    if (argResults!.name == 'check-app') return _runCheckApp(argResults!.rest);
     final dataSource = argResults!.option('data')!;
     final lockfilePath = argResults!.option('lockfile')!;
     final offline = argResults!.flag('offline');
@@ -98,6 +105,41 @@ class CheckCommand extends Command<void> {
     stdout.writeln(report.text);
     exitCode = report.hasBlocker ? 1 : 0;
   }
+}
+
+const _checkAppUsage = 'Usage: flutter_ready check-app <app.apk|app.aab>';
+
+/// `flutter_ready check-app <app.apk|app.aab>`: exit 1 when a 64-bit native
+/// library is not 16 KB ready, 0 when all are, 2 when the file can't be read.
+void _runCheckApp(List<String> rest) {
+  if (rest.length != 1) {
+    throw UsageException('Expected one path.', _checkAppUsage);
+  }
+  final path = rest.single;
+  final extension = p.extension(path).toLowerCase();
+  if (extension != '.apk' && extension != '.aab') {
+    return _failApp('only .apk and .aab files are supported, got $path.');
+  }
+  final List<int> bytes;
+  try {
+    bytes = File(path).readAsBytesSync();
+  } on PathNotFoundException {
+    return _failApp('file not found: $path');
+  } on FileSystemException {
+    return _failApp('cannot read file: $path');
+  }
+  try {
+    final result = checkAppAlignment(bytes);
+    stdout.writeln(formatAppReport(result));
+    exitCode = result.passed ? 0 : 1;
+  } on Object {
+    _failApp('$path is not a valid APK/AAB (could not read it as a zip).');
+  }
+}
+
+void _failApp(String message) {
+  stderr.writeln('flutter_ready check-app: $message');
+  exitCode = 2;
 }
 
 /// The hosted packages a live check would run for: those that aren't in

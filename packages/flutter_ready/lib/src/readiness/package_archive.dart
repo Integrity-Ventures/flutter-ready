@@ -30,37 +30,24 @@ Uint8List _decodeGZipMember(List<int> archiveBytes) {
     // actually ends below, via a search over prefix lengths.
   }
 
-  // decodeStream's readiness at prefix length L is a simple three-zone
-  // function of L: incomplete (returns null) while L is short of the
-  // member's true end, complete (returns bytes) right at that end, and
-  // erroring (throws) once L runs into bytes past it that don't parse as a
-  // continuation. That shape is exactly what binary search needs to land
-  // inside the (possibly one-byte-wide) complete zone in O(log n) tries.
-  var low = 0, high = bytes.length;
-  Uint8List? decoded;
-  var decodedAt = -1;
-  while (low <= high) {
-    final mid = low + (high - low) ~/ 2;
+  // Zero padding after the member: the member's own trailer (CRC32 + size)
+  // may end in zero bytes too, so the member ends within a few bytes of the
+  // last non-zero byte. Try those few prefix lengths.
+  var lastNonZero = bytes.length - 1;
+  while (lastNonZero >= 0 && bytes[lastNonZero] == 0) {
+    lastNonZero--;
+  }
+  final firstCandidate = lastNonZero + 1;
+  final lastCandidate = (firstCandidate + 8).clamp(0, bytes.length);
+  for (var length = firstCandidate; length <= lastCandidate; length++) {
     try {
-      final result = tryDecodePrefix(mid);
-      if (result != null) {
-        decoded = result;
-        decodedAt = mid;
-        break;
-      }
-      low = mid + 1;
+      final decoded = tryDecodePrefix(length);
+      if (decoded != null) return decoded;
     } on FormatException {
-      high = mid - 1;
+      // Not the member's end; try the next length.
     }
   }
-
-  if (decoded == null) {
-    throw const FormatException('Truncated gzip archive');
-  }
-  if (bytes.skip(decodedAt).any((b) => b != 0)) {
-    throw const FormatException('Filter error, bad data');
-  }
-  return decoded;
+  throw const FormatException('Truncated gzip archive');
 }
 
 /// The entry paths inside a pub.dev package archive (a gzip-compressed tar),
