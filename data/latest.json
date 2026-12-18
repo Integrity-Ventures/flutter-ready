@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T08:32:32.368992Z",
+  "generatedAt": "2026-12-18T08:24:54.651730Z",
   "discovery": {
     "method": "pubdev-search",
     "queries": [
@@ -41,8 +41,8 @@
     },
     {
       "name": "path_provider",
-      "version": "2.1.6",
-      "published": "2026-06-15T13:51:07.158561Z",
+      "version": "2.1.7",
+      "published": "2026-12-17T17:44:36.186207Z",
       "downloadCount30Days": 11956750,
       "likeCount": 5577,
       "swiftpm": {
@@ -2033,7 +2033,7 @@
       "name": "advertising_id",
       "version": "2.7.1",
       "published": "2024-09-06T06:04:23.062711Z",
-      "downloadCount30Days": 96977,
+      "downloadCount30Days": 100725,
       "likeCount": 42,
       "swiftpm": {
         "tag": false,
@@ -3565,7 +3565,7 @@
       "name": "ably_flutter",
       "version": "1.2.44",
       "published": "2026-04-09T12:36:30.013678Z",
-      "downloadCount30Days": 17095,
+      "downloadCount30Days": 17223,
       "likeCount": 49,
       "swiftpm": {
         "tag": false,
