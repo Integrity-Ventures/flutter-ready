@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:57:33.262282Z",
+  "generatedAt": "2026-12-25T09:07:39.704738Z",
   "discovery": {
     "method": "pubdev-search",
     "queries": [
@@ -14,7 +14,7 @@
       "name": "jni",
       "version": "1.3.0",
       "published": "2026-12-17T03:00:40.589110Z",
-      "downloadCount30Days": 12519748,
+      "downloadCount30Days": 12803266,
       "likeCount": 66,
       "swiftpm": {
         "tag": false,
@@ -43,7 +43,7 @@
       "name": "path_provider",
       "version": "2.1.7",
       "published": "2026-12-17T17:44:36.186207Z",
-      "downloadCount30Days": 12474401,
+      "downloadCount30Days": 12788367,
       "likeCount": 5577,
       "swiftpm": {
         "tag": false,
@@ -73,7 +73,7 @@
       "name": "url_launcher",
       "version": "6.3.3",
       "published": "2026-10-02T19:30:33.326395Z",
-      "downloadCount30Days": 11304604,
+      "downloadCount30Days": 11555722,
       "likeCount": 8196,
       "swiftpm": {
         "tag": true,
@@ -102,7 +102,7 @@
       "name": "shared_preferences",
       "version": "2.5.6",
       "published": "2026-10-05T23:53:39.579508Z",
-      "downloadCount30Days": 10573505,
+      "downloadCount30Days": 10812221,
       "likeCount": 10595,
       "swiftpm": {
         "tag": true,
@@ -131,7 +131,7 @@
       "name": "flutter_plugin_android_lifecycle",
       "version": "2.0.35",
       "published": "2026-06-02T22:24:01.293753Z",
-      "downloadCount30Days": 9278586,
+      "downloadCount30Days": 9493587,
       "likeCount": 120,
       "swiftpm": {
         "tag": false,
@@ -160,7 +160,7 @@
       "name": "package_info_plus",
       "version": "10.2.2",
       "published": "2026-10-01T19:31:55.187002Z",
-      "downloadCount30Days": 8599337,
+      "downloadCount30Days": 8817122,
       "likeCount": 2811,
       "swiftpm": {
         "tag": true,
@@ -189,7 +189,7 @@
       "name": "jni_flutter",
       "version": "1.1.1",
       "published": "2026-12-17T03:00:23.797875Z",
-      "downloadCount30Days": 7900435,
+      "downloadCount30Days": 8108112,
       "likeCount": 19,
       "swiftpm": {
         "tag": false,
@@ -218,8 +218,8 @@
       "name": "flutter_secure_storage",
       "version": "11.2.0",
       "published": "2026-09-16T11:48:19.409417Z",
-      "downloadCount30Days": 7399984,
-      "likeCount": 4521,
+      "downloadCount30Days": 7579109,
+      "likeCount": 4522,
       "swiftpm": {
         "tag": true,
         "archive": true,
@@ -247,7 +247,7 @@
       "name": "image_picker",
       "version": "1.2.4",
       "published": "2026-10-06T01:57:15.735158Z",
-      "downloadCount30Days": 6985566,
+      "downloadCount30Days": 7144154,
       "likeCount": 7779,
       "swiftpm": {
         "tag": true,
@@ -276,7 +276,7 @@
       "name": "firebase_core",
       "version": "5.3.0",
       "published": "2026-12-14T15:03:20.988825Z",
-      "downloadCount30Days": 6884070,
+      "downloadCount30Days": 7058370,
       "likeCount": 4085,
       "swiftpm": {
         "tag": true,
@@ -305,7 +305,7 @@
       "name": "share_plus",
       "version": "13.3.1",
       "published": "2026-10-01T19:31:45.572575Z",
-      "downloadCount30Days": 6323066,
+      "downloadCount30Days": 6480617,
       "likeCount": 4039,
       "swiftpm": {
         "tag": true,
@@ -334,7 +334,7 @@
       "name": "file_picker",
       "version": "13.6.3",
       "published": "2026-12-13T12:26:39.767977Z",
-      "downloadCount30Days": 6188198,
+      "downloadCount30Days": 6313817,
       "likeCount": 4958,
       "swiftpm": {
         "tag": true,
@@ -363,7 +363,7 @@
       "name": "device_info_plus",
       "version": "13.3.0",
       "published": "2026-10-01T19:32:00.385215Z",
-      "downloadCount30Days": 5379981,
+      "downloadCount30Days": 5524684,
       "likeCount": 3043,
       "swiftpm": {
         "tag": true,
@@ -392,7 +392,7 @@
       "name": "connectivity_plus",
       "version": "7.3.2",
       "published": "2026-10-01T19:32:11.339157Z",
-      "downloadCount30Days": 5086428,
+      "downloadCount30Days": 5214773,
       "likeCount": 4114,
       "swiftpm": {
         "tag": true,
@@ -421,7 +421,7 @@
       "name": "firebase_messaging",
       "version": "17.2.0",
       "published": "2026-12-14T15:06:45.524440Z",
-      "downloadCount30Days": 5021123,
+      "downloadCount30Days": 5157181,
       "likeCount": 3956,
       "swiftpm": {
         "tag": true,
@@ -450,7 +450,7 @@
       "name": "video_player",
       "version": "2.14.1",
       "published": "2026-10-02T21:58:29.522962Z",
-      "downloadCount30Days": 4845987,
+      "downloadCount30Days": 4962392,
       "likeCount": 3731,
       "swiftpm": {
         "tag": true,
@@ -479,7 +479,7 @@
       "name": "sqflite",
       "version": "2.4.8",
       "published": "2026-12-18T11:01:53.858926Z",
-      "downloadCount30Days": 4783687,
+      "downloadCount30Days": 4901677,
       "likeCount": 5584,
       "swiftpm": {
         "tag": true,
@@ -508,7 +508,7 @@
       "name": "webview_flutter",
       "version": "4.14.1",
       "published": "2026-07-07T17:29:37.749395Z",
-      "downloadCount30Days": 4728136,
+      "downloadCount30Days": 4843828,
       "likeCount": 4537,
       "swiftpm": {
         "tag": true,
@@ -537,7 +537,7 @@
       "name": "flutter_local_notifications",
       "version": "23.2.0",
       "published": "2026-12-15T10:01:22.954679Z",
-      "downloadCount30Days": 4717755,
+      "downloadCount30Days": 4837266,
       "likeCount": 7370,
       "swiftpm": {
         "tag": true,
@@ -566,7 +566,7 @@
       "name": "permission_handler",
       "version": "13.1.1",
       "published": "2026-12-07T12:22:43.425844Z",
-      "downloadCount30Days": 4480517,
+      "downloadCount30Days": 4598327,
       "likeCount": 6019,
       "swiftpm": {
         "tag": true,
@@ -595,7 +595,7 @@
       "name": "app_links",
       "version": "7.2.2",
       "published": "2026-10-06T13:54:36.730853Z",
-      "downloadCount30Days": 4094146,
+      "downloadCount30Days": 4186394,
       "likeCount": 1327,
       "swiftpm": {
         "tag": true,
@@ -624,7 +624,7 @@
       "name": "geolocator",
       "version": "14.2.0",
       "published": "2026-12-07T11:08:25.936338Z",
-      "downloadCount30Days": 3629514,
+      "downloadCount30Days": 3725133,
       "likeCount": 6143,
       "swiftpm": {
         "tag": true,
@@ -653,7 +653,7 @@
       "name": "wakelock_plus",
       "version": "1.8.2",
       "published": "2026-10-22T18:16:32.151366Z",
-      "downloadCount30Days": 3148522,
+      "downloadCount30Days": 3234369,
       "likeCount": 653,
       "swiftpm": {
         "tag": true,
@@ -682,7 +682,7 @@
       "name": "google_sign_in",
       "version": "7.2.0",
       "published": "2025-09-17T18:37:54.811927Z",
-      "downloadCount30Days": 3056381,
+      "downloadCount30Days": 3126351,
       "likeCount": 3616,
       "swiftpm": {
         "tag": true,
@@ -711,8 +711,8 @@
       "name": "mobile_scanner",
       "version": "7.5.1",
       "published": "2026-12-11T17:22:15.974314Z",
-      "downloadCount30Days": 2809072,
-      "likeCount": 2316,
+      "downloadCount30Days": 2887966,
+      "likeCount": 2317,
       "swiftpm": {
         "tag": true,
         "archive": true,
@@ -740,7 +740,7 @@
       "name": "firebase_analytics",
       "version": "13.2.0",
       "published": "2026-12-14T15:05:16.526344Z",
-      "downloadCount30Days": 2712583,
+      "downloadCount30Days": 2796428,
       "likeCount": 1316,
       "swiftpm": {
         "tag": true,
@@ -769,7 +769,7 @@
       "name": "firebase_crashlytics",
       "version": "6.2.0",
       "published": "2026-12-14T15:05:53.834958Z",
-      "downloadCount30Days": 2697613,
+      "downloadCount30Days": 2779591,
       "likeCount": 1335,
       "swiftpm": {
         "tag": true,
@@ -798,7 +798,7 @@
       "name": "firebase_auth",
       "version": "7.2.0",
       "published": "2026-12-14T15:04:33.187349Z",
-      "downloadCount30Days": 2584058,
+      "downloadCount30Days": 2639035,
       "likeCount": 4306,
       "swiftpm": {
         "tag": true,
@@ -827,7 +827,7 @@
       "name": "local_auth",
       "version": "3.0.4",
       "published": "2026-12-15T23:30:51.833960Z",
-      "downloadCount30Days": 2326485,
+      "downloadCount30Days": 2395967,
       "likeCount": 3387,
       "swiftpm": {
         "tag": true,
@@ -856,7 +856,7 @@
       "name": "sentry_flutter",
       "version": "10.10.0",
       "published": "2026-12-23T17:37:18.202252Z",
-      "downloadCount30Days": 2313694,
+      "downloadCount30Days": 2374839,
       "likeCount": 1089,
       "swiftpm": {
         "tag": true,
@@ -885,7 +885,7 @@
       "name": "gtk",
       "version": "2.2.0",
       "published": "2026-05-04T15:05:00.061999Z",
-      "downloadCount30Days": 2255052,
+      "downloadCount30Days": 2299114,
       "likeCount": 42,
       "swiftpm": {
         "tag": false,
@@ -914,8 +914,8 @@
       "name": "flutter_native_splash",
       "version": "2.4.8",
       "published": "2026-05-29T20:03:33.749162Z",
-      "downloadCount30Days": 2223054,
-      "likeCount": 9827,
+      "downloadCount30Days": 2283358,
+      "likeCount": 9828,
       "swiftpm": {
         "tag": false,
         "archive": false,
@@ -944,7 +944,7 @@
       "name": "audioplayers",
       "version": "6.8.1",
       "published": "2026-06-27T13:47:09.650930Z",
-      "downloadCount30Days": 2148157,
+      "downloadCount30Days": 2199148,
       "likeCount": 3455,
       "swiftpm": {
         "tag": true,
@@ -973,7 +973,7 @@
       "name": "sign_in_with_apple",
       "version": "8.2.0",
       "published": "2026-08-27T11:42:37.872720Z",
-      "downloadCount30Days": 2139191,
+      "downloadCount30Days": 2187922,
       "likeCount": 2203,
       "swiftpm": {
         "tag": true,
@@ -1002,7 +1002,7 @@
       "name": "audio_session",
       "version": "0.2.4",
       "published": "2026-06-29T13:10:31.881382Z",
-      "downloadCount30Days": 2068701,
+      "downloadCount30Days": 2127852,
       "likeCount": 371,
       "swiftpm": {
         "tag": true,
@@ -1031,7 +1031,7 @@
       "name": "record",
       "version": "7.2.0",
       "published": "2026-11-11T21:21:23.254318Z",
-      "downloadCount30Days": 1982922,
+      "downloadCount30Days": 2034537,
       "likeCount": 904,
       "swiftpm": {
         "tag": true,
@@ -1060,7 +1060,7 @@
       "name": "cloud_firestore",
       "version": "7.3.0",
       "published": "2026-12-14T15:05:35.877623Z",
-      "downloadCount30Days": 1881244,
+      "downloadCount30Days": 1923248,
       "likeCount": 3784,
       "swiftpm": {
         "tag": true,
@@ -1089,7 +1089,7 @@
       "name": "just_audio",
       "version": "0.10.6",
       "published": "2026-06-29T13:36:46.318814Z",
-      "downloadCount30Days": 1815568,
+      "downloadCount30Days": 1869056,
       "likeCount": 4154,
       "swiftpm": {
         "tag": true,
@@ -1118,7 +1118,7 @@
       "name": "flutter_timezone",
       "version": "5.1.1",
       "published": "2026-10-03T11:34:16.951907Z",
-      "downloadCount30Days": 1716974,
+      "downloadCount30Days": 1770380,
       "likeCount": 345,
       "swiftpm": {
         "tag": true,
@@ -1147,7 +1147,7 @@
       "name": "in_app_review",
       "version": "2.0.12",
       "published": "2026-05-15T13:02:25.768745Z",
-      "downloadCount30Days": 1653711,
+      "downloadCount30Days": 1706969,
       "likeCount": 2465,
       "swiftpm": {
         "tag": true,
@@ -1176,7 +1176,7 @@
       "name": "printing",
       "version": "6.0.0",
       "published": "2026-12-18T11:49:49.064408Z",
-      "downloadCount30Days": 1571106,
+      "downloadCount30Days": 1612982,
       "likeCount": 1815,
       "swiftpm": {
         "tag": true,
@@ -1205,7 +1205,7 @@
       "name": "firebase_remote_config",
       "version": "7.2.0",
       "published": "2026-12-14T15:07:05.748610Z",
-      "downloadCount30Days": 1535733,
+      "downloadCount30Days": 1588348,
       "likeCount": 657,
       "swiftpm": {
         "tag": true,
@@ -1234,7 +1234,7 @@
       "name": "file_selector",
       "version": "1.1.0",
       "published": "2025-11-21T18:58:18.508014Z",
-      "downloadCount30Days": 1510931,
+      "downloadCount30Days": 1553079,
       "likeCount": 442,
       "swiftpm": {
         "tag": true,
@@ -1260,39 +1260,10 @@
       ]
     },
     {
-      "name": "camera",
-      "version": "0.12.2",
-      "published": "2026-10-27T21:07:05.285083Z",
-      "downloadCount30Days": 1467003,
-      "likeCount": 2607,
-      "swiftpm": {
-        "tag": true,
-        "archive": true,
-        "agrees": true,
-        "checkedPackage": "camera_avfoundation",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "camera_android_camerax",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "camera_android_camerax",
-        "compileSdk": "flutter.compileSdkVersion",
-        "agp": "8.13.1",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "top-downloads"
-      ]
-    },
-    {
       "name": "flutter_inappwebview",
       "version": "6.1.5",
       "published": "2024-10-08T22:11:28.023785Z",
-      "downloadCount30Days": 1466355,
+      "downloadCount30Days": 1510723,
       "likeCount": 2855,
       "swiftpm": {
         "tag": false,
@@ -1318,10 +1289,39 @@
       ]
     },
     {
+      "name": "camera",
+      "version": "0.12.2",
+      "published": "2026-10-27T21:07:05.285083Z",
+      "downloadCount30Days": 1506309,
+      "likeCount": 2607,
+      "swiftpm": {
+        "tag": true,
+        "archive": true,
+        "agrees": true,
+        "checkedPackage": "camera_avfoundation",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "camera_android_camerax",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "camera_android_camerax",
+        "compileSdk": "flutter.compileSdkVersion",
+        "agp": "8.13.1",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "top-downloads"
+      ]
+    },
+    {
       "name": "google_maps_flutter",
       "version": "2.20.1",
       "published": "2026-12-03T21:34:01.148770Z",
-      "downloadCount30Days": 1392990,
+      "downloadCount30Days": 1438790,
       "likeCount": 4634,
       "swiftpm": {
         "tag": true,
@@ -1350,7 +1350,7 @@
       "name": "google_mobile_ads",
       "version": "9.3.0",
       "published": "2026-12-09T17:46:14.733130Z",
-      "downloadCount30Days": 1314365,
+      "downloadCount30Days": 1337351,
       "likeCount": 2489,
       "swiftpm": {
         "tag": true,
@@ -1379,8 +1379,8 @@
       "name": "flutter_image_compress",
       "version": "2.5.1",
       "published": "2026-07-25T13:02:06.533259Z",
-      "downloadCount30Days": 1290191,
-      "likeCount": 1833,
+      "downloadCount30Days": 1323878,
+      "likeCount": 1834,
       "swiftpm": {
         "tag": true,
         "archive": true,
@@ -1408,7 +1408,7 @@
       "name": "flutter_keyboard_visibility_windows",
       "version": "2.0.0",
       "published": "2026-08-24T01:41:29.386465Z",
-      "downloadCount30Days": 1213078,
+      "downloadCount30Days": 1241496,
       "likeCount": 0,
       "swiftpm": {
         "tag": false,
@@ -1437,7 +1437,7 @@
       "name": "flutter_keyboard_visibility_linux",
       "version": "2.0.0",
       "published": "2026-08-24T01:38:02.651634Z",
-      "downloadCount30Days": 1212871,
+      "downloadCount30Days": 1241221,
       "likeCount": 0,
       "swiftpm": {
         "tag": false,
@@ -1466,7 +1466,7 @@
       "name": "flutter_keyboard_visibility_macos",
       "version": "2.0.0",
       "published": "2026-08-24T01:39:37.424247Z",
-      "downloadCount30Days": 1212758,
+      "downloadCount30Days": 1241107,
       "likeCount": 0,
       "swiftpm": {
         "tag": false,
@@ -1495,7 +1495,7 @@
       "name": "speech_to_text",
       "version": "7.5.0",
       "published": "2026-09-14T19:14:48.036781Z",
-      "downloadCount30Days": 1104841,
+      "downloadCount30Days": 1129672,
       "likeCount": 1628,
       "swiftpm": {
         "tag": true,
@@ -1521,39 +1521,10 @@
       ]
     },
     {
-      "name": "firebase_storage",
-      "version": "14.2.0",
-      "published": "2026-12-14T15:07:22.340934Z",
-      "downloadCount30Days": 1071877,
-      "likeCount": 1766,
-      "swiftpm": {
-        "tag": true,
-        "archive": true,
-        "agrees": true,
-        "checkedPackage": "firebase_storage",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "firebase_storage",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "firebase_storage",
-        "compileSdk": "project.ext.compileSdk",
-        "agp": null,
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "top-downloads"
-      ]
-    },
-    {
       "name": "in_app_purchase",
       "version": "3.3.2",
       "published": "2026-12-10T17:15:12.507626Z",
-      "downloadCount30Days": 1068113,
+      "downloadCount30Days": 1102454,
       "likeCount": 2502,
       "swiftpm": {
         "tag": true,
@@ -1579,10 +1550,68 @@
       ]
     },
     {
+      "name": "firebase_storage",
+      "version": "14.2.0",
+      "published": "2026-12-14T15:07:22.340934Z",
+      "downloadCount30Days": 1098756,
+      "likeCount": 1766,
+      "swiftpm": {
+        "tag": true,
+        "archive": true,
+        "agrees": true,
+        "checkedPackage": "firebase_storage",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "firebase_storage",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "firebase_storage",
+        "compileSdk": "project.ext.compileSdk",
+        "agp": null,
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "top-downloads"
+      ]
+    },
+    {
+      "name": "sensors_plus",
+      "version": "7.1.1",
+      "published": "2026-10-01T19:31:49.473313Z",
+      "downloadCount30Days": 1050059,
+      "likeCount": 1045,
+      "swiftpm": {
+        "tag": true,
+        "archive": true,
+        "agrees": true,
+        "checkedPackage": "sensors_plus",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "sensors_plus",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "sensors_plus",
+        "compileSdk": "flutter.compileSdkVersion",
+        "agp": "8.12.1",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "top-downloads"
+      ]
+    },
+    {
       "name": "flutter_tts",
       "version": "4.2.5",
       "published": "2026-01-05T17:54:55.367504Z",
-      "downloadCount30Days": 995915,
+      "downloadCount30Days": 1019497,
       "likeCount": 1608,
       "swiftpm": {
         "tag": false,
@@ -1611,7 +1640,7 @@
       "name": "media_kit_video",
       "version": "2.0.1",
       "published": "2025-12-02T13:15:41.014639Z",
-      "downloadCount30Days": 388996,
+      "downloadCount30Days": 396767,
       "likeCount": 45,
       "swiftpm": {
         "tag": false,
@@ -1640,7 +1669,7 @@
       "name": "youtube_player_iframe",
       "version": "6.0.4",
       "published": "2026-11-21T14:54:27.725916Z",
-      "downloadCount30Days": 345694,
+      "downloadCount30Days": 358448,
       "likeCount": 673,
       "swiftpm": {
         "tag": false,
@@ -1669,7 +1698,7 @@
       "name": "video_compress",
       "version": "3.1.4",
       "published": "2025-02-13T05:50:56.603448Z",
-      "downloadCount30Days": 263513,
+      "downloadCount30Days": 270852,
       "likeCount": 750,
       "swiftpm": {
         "tag": false,
@@ -1698,7 +1727,7 @@
       "name": "video_thumbnail",
       "version": "0.5.6",
       "published": "2025-05-14T02:35:13.711279Z",
-      "downloadCount30Days": 205813,
+      "downloadCount30Days": 208914,
       "likeCount": 619,
       "swiftpm": {
         "tag": false,
@@ -1727,7 +1756,7 @@
       "name": "amplify_analytics_pinpoint",
       "version": "2.17.0",
       "published": "2026-12-14T10:41:34.172843Z",
-      "downloadCount30Days": 183222,
+      "downloadCount30Days": 187347,
       "likeCount": 21,
       "swiftpm": {
         "tag": false,
@@ -1756,7 +1785,7 @@
       "name": "sherpa_onnx",
       "version": "2.0.4",
       "published": "2026-12-09T10:16:44.957798Z",
-      "downloadCount30Days": 159243,
+      "downloadCount30Days": 162963,
       "likeCount": 131,
       "swiftpm": {
         "tag": false,
@@ -1801,7 +1830,7 @@
       "name": "flutter_compass",
       "version": "0.8.1",
       "published": "2024-11-17T13:38:31.566122Z",
-      "downloadCount30Days": 146385,
+      "downloadCount30Days": 148841,
       "likeCount": 192,
       "swiftpm": {
         "tag": false,
@@ -1827,39 +1856,10 @@
       ]
     },
     {
-      "name": "sqflite_sqlcipher",
-      "version": "3.4.1",
-      "published": "2026-08-04T08:31:20.360794Z",
-      "downloadCount30Days": 137651,
-      "likeCount": 167,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "sqflite_sqlcipher",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "sqflite_sqlcipher",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "sqflite_sqlcipher",
-        "compileSdk": "flutter.compileSdkVersion",
-        "agp": "8.5.2",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "ua_client_hints",
       "version": "1.7.0",
       "published": "2026-04-14T15:16:47.638231Z",
-      "downloadCount30Days": 135365,
+      "downloadCount30Days": 140686,
       "likeCount": 52,
       "swiftpm": {
         "tag": false,
@@ -1885,11 +1885,40 @@
       ]
     },
     {
+      "name": "sqflite_sqlcipher",
+      "version": "3.4.1",
+      "published": "2026-08-04T08:31:20.360794Z",
+      "downloadCount30Days": 140514,
+      "likeCount": 167,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "sqflite_sqlcipher",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "sqflite_sqlcipher",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "sqflite_sqlcipher",
+        "compileSdk": "flutter.compileSdkVersion",
+        "agp": "8.5.2",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_background_service",
       "version": "5.1.0",
       "published": "2024-12-21T13:29:54.276202Z",
-      "downloadCount30Days": 121772,
-      "likeCount": 1591,
+      "downloadCount30Days": 125259,
+      "likeCount": 1592,
       "swiftpm": {
         "tag": false,
         "archive": false,
@@ -1917,7 +1946,7 @@
       "name": "share_handler",
       "version": "0.0.25",
       "published": "2025-07-29T22:22:52.533994Z",
-      "downloadCount30Days": 119676,
+      "downloadCount30Days": 123039,
       "likeCount": 161,
       "swiftpm": {
         "tag": false,
@@ -1946,7 +1975,7 @@
       "name": "flutter_downloader",
       "version": "1.12.1",
       "published": "2026-08-22T08:28:20.083161Z",
-      "downloadCount30Days": 116250,
+      "downloadCount30Days": 119049,
       "likeCount": 1640,
       "swiftpm": {
         "tag": false,
@@ -1975,7 +2004,7 @@
       "name": "get_thumbnail_video",
       "version": "0.7.3",
       "published": "2024-11-15T13:16:07.084484Z",
-      "downloadCount30Days": 110095,
+      "downloadCount30Days": 111668,
       "likeCount": 63,
       "swiftpm": {
         "tag": false,
@@ -2004,7 +2033,7 @@
       "name": "advertising_id",
       "version": "2.7.1",
       "published": "2024-09-06T06:04:23.062711Z",
-      "downloadCount30Days": 97390,
+      "downloadCount30Days": 99937,
       "likeCount": 42,
       "swiftpm": {
         "tag": false,
@@ -2033,7 +2062,7 @@
       "name": "flutter_sound",
       "version": "9.30.0",
       "published": "2025-11-27T16:50:18.300063Z",
-      "downloadCount30Days": 95699,
+      "downloadCount30Days": 97779,
       "likeCount": 1641,
       "swiftpm": {
         "tag": false,
@@ -2062,7 +2091,7 @@
       "name": "store_redirect",
       "version": "2.0.4",
       "published": "2025-02-13T23:41:15.141104Z",
-      "downloadCount30Days": 81301,
+      "downloadCount30Days": 83825,
       "likeCount": 296,
       "swiftpm": {
         "tag": false,
@@ -2091,8 +2120,8 @@
       "name": "flutter_scene",
       "version": "0.25.1",
       "published": "2026-12-19T06:47:17.463607Z",
-      "downloadCount30Days": 80218,
-      "likeCount": 393,
+      "downloadCount30Days": 82809,
+      "likeCount": 394,
       "swiftpm": {
         "tag": false,
         "archive": false,
@@ -2120,7 +2149,7 @@
       "name": "device_calendar",
       "version": "4.3.3",
       "published": "2024-09-29T02:43:09.550526Z",
-      "downloadCount30Days": 77600,
+      "downloadCount30Days": 78751,
       "likeCount": 281,
       "swiftpm": {
         "tag": false,
@@ -2149,7 +2178,7 @@
       "name": "desktop_webview_auth",
       "version": "0.0.16",
       "published": "2025-10-28T10:16:01.927118Z",
-      "downloadCount30Days": 55178,
+      "downloadCount30Days": 61930,
       "likeCount": 54,
       "swiftpm": {
         "tag": false,
@@ -2175,39 +2204,10 @@
       ]
     },
     {
-      "name": "system_date_time_format",
-      "version": "2.0.0",
-      "published": "2026-11-22T12:54:09.016919Z",
-      "downloadCount30Days": 54658,
-      "likeCount": 17,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "system_date_time_format",
-        "nativeIos": false,
-        "reason": "not-ios-plugin"
-      },
-      "alignment": {
-        "checkedPackage": "system_date_time_format",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "system_date_time_format",
-        "compileSdk": null,
-        "agp": null,
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "flutter_icmp_ping",
       "version": "3.1.3",
       "published": "2023-09-01T06:38:14.196020Z",
-      "downloadCount30Days": 54567,
+      "downloadCount30Days": 57190,
       "likeCount": 15,
       "swiftpm": {
         "tag": false,
@@ -2236,7 +2236,7 @@
       "name": "flutter_pcm_sound",
       "version": "3.3.3",
       "published": "2025-10-04T18:02:52.109823Z",
-      "downloadCount30Days": 54250,
+      "downloadCount30Days": 56023,
       "likeCount": 45,
       "swiftpm": {
         "tag": false,
@@ -2262,10 +2262,39 @@
       ]
     },
     {
+      "name": "system_date_time_format",
+      "version": "2.0.0",
+      "published": "2026-11-22T12:54:09.016919Z",
+      "downloadCount30Days": 55858,
+      "likeCount": 17,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "system_date_time_format",
+        "nativeIos": false,
+        "reason": "not-ios-plugin"
+      },
+      "alignment": {
+        "checkedPackage": "system_date_time_format",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "system_date_time_format",
+        "compileSdk": null,
+        "agp": null,
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_js",
       "version": "0.8.7",
       "published": "2026-01-27T20:22:28.611796Z",
-      "downloadCount30Days": 53341,
+      "downloadCount30Days": 54888,
       "likeCount": 360,
       "swiftpm": {
         "tag": false,
@@ -2300,7 +2329,7 @@
       "name": "image_editor",
       "version": "1.6.0",
       "published": "2024-11-22T06:28:50.850356Z",
-      "downloadCount30Days": 52076,
+      "downloadCount30Days": 54198,
       "likeCount": 371,
       "swiftpm": {
         "tag": false,
@@ -2329,7 +2358,7 @@
       "name": "fullscreen_window",
       "version": "1.2.2",
       "published": "2026-12-05T03:50:16.707708Z",
-      "downloadCount30Days": 48647,
+      "downloadCount30Days": 48154,
       "likeCount": 30,
       "swiftpm": {
         "tag": false,
@@ -2355,39 +2384,10 @@
       ]
     },
     {
-      "name": "super_keyboard",
-      "version": "0.4.3",
-      "published": "2026-12-07T05:44:37.735334Z",
-      "downloadCount30Days": 44375,
-      "likeCount": 8,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "super_keyboard",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "super_keyboard",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "super_keyboard",
-        "compileSdk": "flutter.compileSdkVersion",
-        "agp": "8.1.0",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "country_codes",
       "version": "3.3.0",
       "published": "2025-02-13T16:27:34.149692Z",
-      "downloadCount30Days": 43234,
+      "downloadCount30Days": 44886,
       "likeCount": 134,
       "swiftpm": {
         "tag": false,
@@ -2413,10 +2413,39 @@
       ]
     },
     {
+      "name": "super_keyboard",
+      "version": "0.4.3",
+      "published": "2026-12-07T05:44:37.735334Z",
+      "downloadCount30Days": 44492,
+      "likeCount": 8,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "super_keyboard",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "super_keyboard",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "super_keyboard",
+        "compileSdk": "flutter.compileSdkVersion",
+        "agp": "8.1.0",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_exif_rotation",
       "version": "0.5.2",
       "published": "2024-09-30T20:01:11.899426Z",
-      "downloadCount30Days": 39688,
+      "downloadCount30Days": 40781,
       "likeCount": 96,
       "swiftpm": {
         "tag": false,
@@ -2442,10 +2471,39 @@
       ]
     },
     {
+      "name": "push",
+      "version": "3.3.3",
+      "published": "2025-01-14T22:20:14.899935Z",
+      "downloadCount30Days": 40340,
+      "likeCount": 141,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "push",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "push",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "push",
+        "compileSdk": "35",
+        "agp": "8.7.3",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_vodozemac",
       "version": "0.10.0",
       "published": "2026-11-24T15:15:55.759787Z",
-      "downloadCount30Days": 39071,
+      "downloadCount30Days": 40300,
       "likeCount": 2,
       "swiftpm": {
         "tag": false,
@@ -2474,7 +2532,7 @@
       "name": "onfido_sdk",
       "version": "12.0.0",
       "published": "2026-12-04T11:54:51.949546Z",
-      "downloadCount30Days": 39052,
+      "downloadCount30Days": 39899,
       "likeCount": 17,
       "swiftpm": {
         "tag": false,
@@ -2500,39 +2558,10 @@
       ]
     },
     {
-      "name": "push",
-      "version": "3.3.3",
-      "published": "2025-01-14T22:20:14.899935Z",
-      "downloadCount30Days": 38695,
-      "likeCount": 141,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "push",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "push",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "push",
-        "compileSdk": "35",
-        "agp": "8.7.3",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "flutter_aepcore",
       "version": "5.1.0",
       "published": "2026-06-05T10:31:42.026165Z",
-      "downloadCount30Days": 35987,
+      "downloadCount30Days": 37381,
       "likeCount": 2,
       "swiftpm": {
         "tag": false,
@@ -2561,7 +2590,7 @@
       "name": "fk_user_agent",
       "version": "2.1.0",
       "published": "2022-01-19T15:08:28.249114Z",
-      "downloadCount30Days": 34703,
+      "downloadCount30Days": 35066,
       "likeCount": 44,
       "swiftpm": {
         "tag": false,
@@ -2590,7 +2619,7 @@
       "name": "store_checker",
       "version": "1.8.0",
       "published": "2025-02-28T15:47:00.293823Z",
-      "downloadCount30Days": 33569,
+      "downloadCount30Days": 34520,
       "likeCount": 97,
       "swiftpm": {
         "tag": false,
@@ -2619,7 +2648,7 @@
       "name": "device_region",
       "version": "1.4.0",
       "published": "2024-02-06T12:35:16.781903Z",
-      "downloadCount30Days": 32240,
+      "downloadCount30Days": 32483,
       "likeCount": 26,
       "swiftpm": {
         "tag": false,
@@ -2648,7 +2677,7 @@
       "name": "gallery_saver_plus",
       "version": "3.2.9",
       "published": "2025-08-25T13:40:32.609630Z",
-      "downloadCount30Days": 29691,
+      "downloadCount30Days": 30484,
       "likeCount": 31,
       "swiftpm": {
         "tag": false,
@@ -2674,10 +2703,39 @@
       ]
     },
     {
+      "name": "apivideo_live_stream",
+      "version": "1.2.0",
+      "published": "2024-02-15T11:07:44.449326Z",
+      "downloadCount30Days": 30217,
+      "likeCount": 99,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "apivideo_live_stream",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "apivideo_live_stream",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "apivideo_live_stream",
+        "compileSdk": "34",
+        "agp": "8.2.2",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "vpn_permission",
       "version": "0.0.2",
       "published": "2025-02-27T09:24:38.325922Z",
-      "downloadCount30Days": 29389,
+      "downloadCount30Days": 29960,
       "likeCount": 4,
       "swiftpm": {
         "tag": false,
@@ -2703,10 +2761,68 @@
       ]
     },
     {
+      "name": "flutter_network_capabilities",
+      "version": "0.0.3",
+      "published": "2026-06-15T16:38:10.814379Z",
+      "downloadCount30Days": 29513,
+      "likeCount": 7,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "flutter_network_capabilities",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "flutter_network_capabilities",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "flutter_network_capabilities",
+        "compileSdk": "33",
+        "agp": "8.6.0",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
+      "name": "flutter_pty",
+      "version": "0.4.2",
+      "published": "2025-01-06T12:40:28.325125Z",
+      "downloadCount30Days": 29486,
+      "likeCount": 24,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "flutter_pty",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "flutter_pty",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "flutter_pty",
+        "compileSdk": "35",
+        "agp": "8.1.0",
+        "ndk": "android.ndkVersion"
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "apple_maps_flutter",
       "version": "1.4.0",
       "published": "2025-01-23T12:40:38.379129Z",
-      "downloadCount30Days": 28737,
+      "downloadCount30Days": 29426,
       "likeCount": 73,
       "swiftpm": {
         "tag": false,
@@ -2735,7 +2851,7 @@
       "name": "courier_dart_sdk",
       "version": "0.2.1",
       "published": "2026-11-04T12:23:21.386459Z",
-      "downloadCount30Days": 28430,
+      "downloadCount30Days": 28462,
       "likeCount": 7,
       "swiftpm": {
         "tag": false,
@@ -2764,7 +2880,7 @@
       "name": "libphonenumber_plugin",
       "version": "0.3.3",
       "published": "2023-12-08T17:39:44.476187Z",
-      "downloadCount30Days": 27960,
+      "downloadCount30Days": 28456,
       "likeCount": 15,
       "swiftpm": {
         "tag": false,
@@ -2790,39 +2906,10 @@
       ]
     },
     {
-      "name": "flutter_network_capabilities",
-      "version": "0.0.3",
-      "published": "2026-06-15T16:38:10.814379Z",
-      "downloadCount30Days": 27949,
-      "likeCount": 7,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "flutter_network_capabilities",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "flutter_network_capabilities",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "flutter_network_capabilities",
-        "compileSdk": "33",
-        "agp": "8.6.0",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "open_mail_app_plus",
       "version": "0.0.2",
       "published": "2025-04-16T20:26:38.335560Z",
-      "downloadCount30Days": 27920,
+      "downloadCount30Days": 28164,
       "likeCount": 15,
       "swiftpm": {
         "tag": false,
@@ -2851,7 +2938,7 @@
       "name": "flutter_aepedgeidentity",
       "version": "5.0.0",
       "published": "2025-03-05T00:49:47.846301Z",
-      "downloadCount30Days": 26972,
+      "downloadCount30Days": 28081,
       "likeCount": 0,
       "swiftpm": {
         "tag": false,
@@ -2877,10 +2964,39 @@
       ]
     },
     {
+      "name": "flutter_credit_card",
+      "version": "4.1.0",
+      "published": "2025-02-25T09:40:49.398749Z",
+      "downloadCount30Days": 28077,
+      "likeCount": 1101,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "flutter_credit_card",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "flutter_credit_card",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "flutter_credit_card",
+        "compileSdk": "31",
+        "agp": null,
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_aepedge",
       "version": "5.0.0",
       "published": "2025-03-05T01:25:24.317464Z",
-      "downloadCount30Days": 26954,
+      "downloadCount30Days": 28061,
       "likeCount": 2,
       "swiftpm": {
         "tag": false,
@@ -2909,7 +3025,7 @@
       "name": "root_jailbreak_sniffer",
       "version": "1.1.4",
       "published": "2025-10-01T07:23:50.408774Z",
-      "downloadCount30Days": 26763,
+      "downloadCount30Days": 27591,
       "likeCount": 30,
       "swiftpm": {
         "tag": false,
@@ -2935,10 +3051,27 @@
       ]
     },
     {
+      "name": "ios_insecure_screen_detector",
+      "version": "0.0.2",
+      "published": "2021-09-16T12:56:55.428911Z",
+      "downloadCount30Days": 27553,
+      "likeCount": 20,
+      "swiftpm": null,
+      "alignment": null,
+      "android": null,
+      "errors": [
+        "ios_insecure_screen_detector archive decode: FormatException: Truncated gzip archive",
+        "ios_insecure_screen_detector archive decode: FormatException: Truncated gzip archive"
+      ],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "http_proxy",
       "version": "1.2.3",
       "published": "2025-04-24T10:26:57.501056Z",
-      "downloadCount30Days": 26355,
+      "downloadCount30Days": 27260,
       "likeCount": 38,
       "swiftpm": {
         "tag": false,
@@ -2964,27 +3097,10 @@
       ]
     },
     {
-      "name": "ios_insecure_screen_detector",
-      "version": "0.0.2",
-      "published": "2021-09-16T12:56:55.428911Z",
-      "downloadCount30Days": 26045,
-      "likeCount": 20,
-      "swiftpm": null,
-      "alignment": null,
-      "android": null,
-      "errors": [
-        "ios_insecure_screen_detector archive decode: FormatException: Truncated gzip archive",
-        "ios_insecure_screen_detector archive decode: FormatException: Truncated gzip archive"
-      ],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "otp_autofill",
       "version": "4.1.0",
       "published": "2024-10-21T14:11:02.186265Z",
-      "downloadCount30Days": 25588,
+      "downloadCount30Days": 26481,
       "likeCount": 293,
       "swiftpm": {
         "tag": false,
@@ -3013,7 +3129,7 @@
       "name": "flutter_edge_ai_litertlm",
       "version": "1.25.1",
       "published": "2026-12-22T23:15:15.447532Z",
-      "downloadCount30Days": 23805,
+      "downloadCount30Days": 24480,
       "likeCount": 22,
       "swiftpm": {
         "tag": false,
@@ -3039,10 +3155,39 @@
       ]
     },
     {
+      "name": "google_sign_in_dartio",
+      "version": "0.3.3",
+      "published": "2026-12-08T19:21:54.146100Z",
+      "downloadCount30Days": 23666,
+      "likeCount": 29,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "google_sign_in_dartio",
+        "nativeIos": false,
+        "reason": "no-native-ios-code"
+      },
+      "alignment": {
+        "checkedPackage": "google_sign_in_dartio",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "google_sign_in_dartio",
+        "compileSdk": null,
+        "agp": null,
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "ditto_live",
       "version": "5.3.1",
       "published": "2026-12-21T18:39:42.506058Z",
-      "downloadCount30Days": 23732,
+      "downloadCount30Days": 23478,
       "likeCount": 15,
       "swiftpm": {
         "tag": false,
@@ -3068,68 +3213,10 @@
       ]
     },
     {
-      "name": "flutter_pty",
-      "version": "0.4.2",
-      "published": "2025-01-06T12:40:28.325125Z",
-      "downloadCount30Days": 23353,
-      "likeCount": 24,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "flutter_pty",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "flutter_pty",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "flutter_pty",
-        "compileSdk": "35",
-        "agp": "8.1.0",
-        "ndk": "android.ndkVersion"
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "apivideo_live_stream",
-      "version": "1.2.0",
-      "published": "2024-02-15T11:07:44.449326Z",
-      "downloadCount30Days": 23006,
-      "likeCount": 99,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "apivideo_live_stream",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "apivideo_live_stream",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "apivideo_live_stream",
-        "compileSdk": "34",
-        "agp": "8.2.2",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "flutter_document_picker",
       "version": "5.2.3",
       "published": "2023-06-07T20:56:13.917338Z",
-      "downloadCount30Days": 22918,
+      "downloadCount30Days": 23342,
       "likeCount": 52,
       "swiftpm": {
         "tag": false,
@@ -3155,39 +3242,10 @@
       ]
     },
     {
-      "name": "flutter_credit_card",
-      "version": "4.1.0",
-      "published": "2025-02-25T09:40:49.398749Z",
-      "downloadCount30Days": 22340,
-      "likeCount": 1101,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "flutter_credit_card",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "flutter_credit_card",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "flutter_credit_card",
-        "compileSdk": "31",
-        "agp": null,
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "flutter_google_places_sdk",
       "version": "0.4.3",
       "published": "2025-12-30T10:54:40.606216Z",
-      "downloadCount30Days": 21450,
+      "downloadCount30Days": 22222,
       "likeCount": 110,
       "swiftpm": {
         "tag": false,
@@ -3216,7 +3274,7 @@
       "name": "reshub_flutter",
       "version": "0.0.27",
       "published": "2026-06-26T09:02:04.660867Z",
-      "downloadCount30Days": 21258,
+      "downloadCount30Days": 22003,
       "likeCount": 1,
       "swiftpm": {
         "tag": false,
@@ -3245,7 +3303,7 @@
       "name": "flutter_jailbreak_detection",
       "version": "1.10.0",
       "published": "2023-01-11T10:25:26.057274Z",
-      "downloadCount30Days": 21169,
+      "downloadCount30Days": 21922,
       "likeCount": 390,
       "swiftpm": {
         "tag": false,
@@ -3274,7 +3332,7 @@
       "name": "flutter_aepassurance",
       "version": "5.0.0",
       "published": "2025-03-05T01:22:44.519057Z",
-      "downloadCount30Days": 20926,
+      "downloadCount30Days": 21762,
       "likeCount": 0,
       "swiftpm": {
         "tag": false,
@@ -3303,7 +3361,7 @@
       "name": "flutter_meta_sdk",
       "version": "1.0.5",
       "published": "2025-04-04T12:58:30.181433Z",
-      "downloadCount30Days": 20444,
+      "downloadCount30Days": 21210,
       "likeCount": 32,
       "swiftpm": {
         "tag": false,
@@ -3329,39 +3387,10 @@
       ]
     },
     {
-      "name": "appwrite",
-      "version": "29.0.0",
-      "published": "2026-12-07T10:05:41.138315Z",
-      "downloadCount30Days": 20230,
-      "likeCount": 583,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "appwrite",
-        "nativeIos": false,
-        "reason": "not-ios-plugin"
-      },
-      "alignment": {
-        "checkedPackage": "appwrite",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "appwrite",
-        "compileSdk": "36",
-        "agp": "8.7.3",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "opus_flutter",
       "version": "3.0.3",
       "published": "2024-07-22T09:35:19.416349Z",
-      "downloadCount30Days": 20115,
+      "downloadCount30Days": 20572,
       "likeCount": 8,
       "swiftpm": {
         "tag": false,
@@ -3387,10 +3416,39 @@
       ]
     },
     {
+      "name": "appwrite",
+      "version": "29.0.0",
+      "published": "2026-12-07T10:05:41.138315Z",
+      "downloadCount30Days": 20453,
+      "likeCount": 583,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "appwrite",
+        "nativeIos": false,
+        "reason": "not-ios-plugin"
+      },
+      "alignment": {
+        "checkedPackage": "appwrite",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "appwrite",
+        "compileSdk": "36",
+        "agp": "8.7.3",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "fast_rsa",
       "version": "3.8.6",
       "published": "2025-10-25T01:23:59.176363Z",
-      "downloadCount30Days": 20000,
+      "downloadCount30Days": 20190,
       "likeCount": 66,
       "swiftpm": {
         "tag": false,
@@ -3450,7 +3508,7 @@
       "name": "flutter_native_video_trimmer",
       "version": "1.1.9",
       "published": "2025-03-20T07:26:06.009551Z",
-      "downloadCount30Days": 19673,
+      "downloadCount30Days": 19890,
       "likeCount": 13,
       "swiftpm": {
         "tag": false,
@@ -3479,7 +3537,7 @@
       "name": "flutter_qr_reader",
       "version": "1.0.5",
       "published": "2021-04-03T04:55:56.204907Z",
-      "downloadCount30Days": 19061,
+      "downloadCount30Days": 19109,
       "likeCount": 80,
       "swiftpm": null,
       "alignment": null,
@@ -3493,27 +3551,10 @@
       ]
     },
     {
-      "name": "flutter_widgetkit",
-      "version": "1.0.3",
-      "published": "2021-03-22T09:08:29.004657Z",
-      "downloadCount30Days": 18473,
-      "likeCount": 63,
-      "swiftpm": null,
-      "alignment": null,
-      "android": null,
-      "errors": [
-        "flutter_widgetkit archive decode: FormatException: Truncated gzip archive",
-        "flutter_widgetkit archive decode: FormatException: Truncated gzip archive"
-      ],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "flutter_phone_direct_caller",
       "version": "2.2.1",
       "published": "2025-04-08T06:00:31.040930Z",
-      "downloadCount30Days": 18386,
+      "downloadCount30Days": 19078,
       "likeCount": 386,
       "swiftpm": {
         "tag": false,
@@ -3542,7 +3583,7 @@
       "name": "applovin_max",
       "version": "4.6.4",
       "published": "2026-06-03T23:25:15.068162Z",
-      "downloadCount30Days": 18166,
+      "downloadCount30Days": 18569,
       "likeCount": 86,
       "swiftpm": {
         "tag": false,
@@ -3571,7 +3612,7 @@
       "name": "spine_flutter",
       "version": "4.3.6",
       "published": "2026-07-09T09:37:15.372730Z",
-      "downloadCount30Days": 18164,
+      "downloadCount30Days": 18559,
       "likeCount": 42,
       "swiftpm": {
         "tag": false,
@@ -3597,10 +3638,27 @@
       ]
     },
     {
+      "name": "flutter_widgetkit",
+      "version": "1.0.3",
+      "published": "2021-03-22T09:08:29.004657Z",
+      "downloadCount30Days": 18537,
+      "likeCount": 63,
+      "swiftpm": null,
+      "alignment": null,
+      "android": null,
+      "errors": [
+        "flutter_widgetkit archive decode: FormatException: Truncated gzip archive",
+        "flutter_widgetkit archive decode: FormatException: Truncated gzip archive"
+      ],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "open_mail",
       "version": "1.2.1",
       "published": "2025-11-03T14:26:52.971117Z",
-      "downloadCount30Days": 17914,
+      "downloadCount30Days": 18334,
       "likeCount": 22,
       "swiftpm": {
         "tag": false,
@@ -3626,68 +3684,10 @@
       ]
     },
     {
-      "name": "image_gallery_saver",
-      "version": "2.0.3",
-      "published": "2023-07-03T11:54:49.291059Z",
-      "downloadCount30Days": 17879,
-      "likeCount": 885,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "image_gallery_saver",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "image_gallery_saver",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "image_gallery_saver",
-        "compileSdk": "30",
-        "agp": "7.3.0",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "google_sign_in_dartio",
-      "version": "0.3.3",
-      "published": "2026-12-08T19:21:54.146100Z",
-      "downloadCount30Days": 17795,
-      "likeCount": 29,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "google_sign_in_dartio",
-        "nativeIos": false,
-        "reason": "no-native-ios-code"
-      },
-      "alignment": {
-        "checkedPackage": "google_sign_in_dartio",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "google_sign_in_dartio",
-        "compileSdk": null,
-        "agp": null,
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "open_settings",
       "version": "2.0.2",
       "published": "2021-07-21T06:31:33.667532Z",
-      "downloadCount30Days": 17548,
+      "downloadCount30Days": 17978,
       "likeCount": 211,
       "swiftpm": {
         "tag": false,
@@ -3713,26 +3713,26 @@
       ]
     },
     {
-      "name": "realm",
-      "version": "20.2.0",
-      "published": "2025-09-24T14:54:07.342888Z",
-      "downloadCount30Days": 16794,
-      "likeCount": 719,
+      "name": "image_gallery_saver",
+      "version": "2.0.3",
+      "published": "2023-07-03T11:54:49.291059Z",
+      "downloadCount30Days": 17902,
+      "likeCount": 885,
       "swiftpm": {
         "tag": false,
         "archive": false,
         "agrees": true,
-        "checkedPackage": "realm",
+        "checkedPackage": "image_gallery_saver",
         "nativeIos": true,
         "reason": null
       },
       "alignment": {
-        "checkedPackage": "realm",
+        "checkedPackage": "image_gallery_saver",
         "soFiles": []
       },
       "android": {
-        "checkedPackage": "realm",
-        "compileSdk": "31",
+        "checkedPackage": "image_gallery_saver",
+        "compileSdk": "30",
         "agp": "7.3.0",
         "ndk": null
       },
@@ -3745,7 +3745,7 @@
       "name": "unique_identifier",
       "version": "0.4.0",
       "published": "2024-11-19T07:57:12.173409Z",
-      "downloadCount30Days": 16781,
+      "downloadCount30Days": 17544,
       "likeCount": 58,
       "swiftpm": {
         "tag": false,
@@ -3771,10 +3771,39 @@
       ]
     },
     {
+      "name": "realm",
+      "version": "20.2.0",
+      "published": "2025-09-24T14:54:07.342888Z",
+      "downloadCount30Days": 17517,
+      "likeCount": 719,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "realm",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "realm",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "realm",
+        "compileSdk": "31",
+        "agp": "7.3.0",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_quick_video_encoder",
       "version": "1.7.2",
       "published": "2024-09-20T08:41:29.150222Z",
-      "downloadCount30Days": 16732,
+      "downloadCount30Days": 17094,
       "likeCount": 28,
       "swiftpm": {
         "tag": false,
@@ -3803,7 +3832,7 @@
       "name": "audiofileplayer",
       "version": "2.1.1",
       "published": "2022-10-21T15:38:23.622182Z",
-      "downloadCount30Days": 16245,
+      "downloadCount30Days": 16720,
       "likeCount": 67,
       "swiftpm": {
         "tag": false,
@@ -3829,10 +3858,39 @@
       ]
     },
     {
+      "name": "sfmc",
+      "version": "9.0.1",
+      "published": "2025-11-14T12:44:37.424751Z",
+      "downloadCount30Days": 16685,
+      "likeCount": 11,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "sfmc",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "sfmc",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "sfmc",
+        "compileSdk": "compile_sdk_version",
+        "agp": "8.6.1",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "onnxruntime",
       "version": "1.4.1",
       "published": "2024-03-27T14:39:24.980172Z",
-      "downloadCount30Days": 16151,
+      "downloadCount30Days": 16491,
       "likeCount": 73,
       "swiftpm": {
         "tag": false,
@@ -3869,68 +3927,10 @@
       ]
     },
     {
-      "name": "super_editor_clipboard",
-      "version": "0.2.10",
-      "published": "2026-03-29T04:34:04.285103Z",
-      "downloadCount30Days": 16050,
-      "likeCount": 2,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "super_editor_clipboard",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "super_editor_clipboard",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "super_editor_clipboard",
-        "compileSdk": null,
-        "agp": null,
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "sfmc",
-      "version": "9.0.1",
-      "published": "2025-11-14T12:44:37.424751Z",
-      "downloadCount30Days": 15966,
-      "likeCount": 11,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "sfmc",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "sfmc",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "sfmc",
-        "compileSdk": "compile_sdk_version",
-        "agp": "8.6.1",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "flutter_app_badge",
       "version": "2.0.2",
       "published": "2023-07-21T10:34:17.519284Z",
-      "downloadCount30Days": 15810,
+      "downloadCount30Days": 16395,
       "likeCount": 40,
       "swiftpm": {
         "tag": false,
@@ -3956,85 +3956,27 @@
       ]
     },
     {
-      "name": "flutter_isolate",
-      "version": "2.1.0",
-      "published": "2024-09-18T00:09:48.519506Z",
-      "downloadCount30Days": 15405,
-      "likeCount": 482,
+      "name": "super_editor_clipboard",
+      "version": "0.2.10",
+      "published": "2026-03-29T04:34:04.285103Z",
+      "downloadCount30Days": 16045,
+      "likeCount": 2,
       "swiftpm": {
         "tag": false,
         "archive": false,
         "agrees": true,
-        "checkedPackage": "flutter_isolate",
+        "checkedPackage": "super_editor_clipboard",
         "nativeIos": true,
         "reason": null
       },
       "alignment": {
-        "checkedPackage": "flutter_isolate",
+        "checkedPackage": "super_editor_clipboard",
         "soFiles": []
       },
       "android": {
-        "checkedPackage": "flutter_isolate",
-        "compileSdk": "34",
-        "agp": "7.4.2",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "flutter_video_info",
-      "version": "1.3.3",
-      "published": "2025-04-02T03:01:24.511386Z",
-      "downloadCount30Days": 15339,
-      "likeCount": 73,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "flutter_video_info",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "flutter_video_info",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "flutter_video_info",
-        "compileSdk": "35",
-        "agp": "8.8.0",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "ably_flutter",
-      "version": "1.2.44",
-      "published": "2026-04-09T12:36:30.013678Z",
-      "downloadCount30Days": 15069,
-      "likeCount": 49,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "ably_flutter",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "ably_flutter",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "ably_flutter",
-        "compileSdk": "flutter.compileSdkVersion ?: 34",
-        "agp": "8.12.1",
+        "checkedPackage": "super_editor_clipboard",
+        "compileSdk": null,
+        "agp": null,
         "ndk": null
       },
       "errors": [],
@@ -4046,7 +3988,7 @@
       "name": "flutter_web_browser",
       "version": "0.17.3",
       "published": "2025-03-15T18:06:51.948332Z",
-      "downloadCount30Days": 15044,
+      "downloadCount30Days": 15943,
       "likeCount": 95,
       "swiftpm": {
         "tag": false,
@@ -4072,10 +4014,97 @@
       ]
     },
     {
+      "name": "flutter_isolate",
+      "version": "2.1.0",
+      "published": "2024-09-18T00:09:48.519506Z",
+      "downloadCount30Days": 15475,
+      "likeCount": 482,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "flutter_isolate",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "flutter_isolate",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "flutter_isolate",
+        "compileSdk": "34",
+        "agp": "7.4.2",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
+      "name": "ably_flutter",
+      "version": "1.2.44",
+      "published": "2026-04-09T12:36:30.013678Z",
+      "downloadCount30Days": 15463,
+      "likeCount": 49,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "ably_flutter",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "ably_flutter",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "ably_flutter",
+        "compileSdk": "flutter.compileSdkVersion ?: 34",
+        "agp": "8.12.1",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
+      "name": "flutter_video_info",
+      "version": "1.3.3",
+      "published": "2025-04-02T03:01:24.511386Z",
+      "downloadCount30Days": 15384,
+      "likeCount": 73,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "flutter_video_info",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "flutter_video_info",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "flutter_video_info",
+        "compileSdk": "35",
+        "agp": "8.8.0",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "flutter_face_core_basic",
       "version": "8.5.830",
       "published": "2026-12-01T09:25:04.911702Z",
-      "downloadCount30Days": 14672,
+      "downloadCount30Days": 15234,
       "likeCount": 2,
       "swiftpm": {
         "tag": false,
@@ -4104,7 +4133,7 @@
       "name": "flutter_aepedgebridge",
       "version": "5.0.0",
       "published": "2025-03-05T01:29:07.786098Z",
-      "downloadCount30Days": 14484,
+      "downloadCount30Days": 14967,
       "likeCount": 0,
       "swiftpm": {
         "tag": false,
@@ -4130,10 +4159,39 @@
       ]
     },
     {
+      "name": "flutter_aepedgeconsent",
+      "version": "5.0.0",
+      "published": "2025-03-05T01:26:21.509206Z",
+      "downloadCount30Days": 14823,
+      "likeCount": 0,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "flutter_aepedgeconsent",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "flutter_aepedgeconsent",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "flutter_aepedgeconsent",
+        "compileSdk": "34",
+        "agp": "8.1.2",
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
       "name": "maps_launcher",
       "version": "3.0.0+1",
       "published": "2024-12-27T16:54:39.864148Z",
-      "downloadCount30Days": 14480,
+      "downloadCount30Days": 14695,
       "likeCount": 472,
       "swiftpm": {
         "tag": false,
@@ -4162,7 +4220,7 @@
       "name": "secure_application",
       "version": "4.1.0",
       "published": "2025-03-17T16:17:04.523445Z",
-      "downloadCount30Days": 14377,
+      "downloadCount30Days": 14665,
       "likeCount": 552,
       "swiftpm": {
         "tag": false,
@@ -4188,97 +4246,10 @@
       ]
     },
     {
-      "name": "system_settings_2",
-      "version": "3.0.2",
-      "published": "2026-01-14T03:36:00.968624Z",
-      "downloadCount30Days": 14285,
-      "likeCount": 2,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "system_settings_2",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "system_settings_2",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "system_settings_2",
-        "compileSdk": "34",
-        "agp": null,
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "flutter_aepedgeconsent",
-      "version": "5.0.0",
-      "published": "2025-03-05T01:26:21.509206Z",
-      "downloadCount30Days": 14167,
-      "likeCount": 0,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "flutter_aepedgeconsent",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "flutter_aepedgeconsent",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "flutter_aepedgeconsent",
-        "compileSdk": "34",
-        "agp": "8.1.2",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
-      "name": "auto_orientation",
-      "version": "2.3.1",
-      "published": "2023-05-02T11:53:04.608996Z",
-      "downloadCount30Days": 14095,
-      "likeCount": 88,
-      "swiftpm": {
-        "tag": false,
-        "archive": false,
-        "agrees": true,
-        "checkedPackage": "auto_orientation",
-        "nativeIos": true,
-        "reason": null
-      },
-      "alignment": {
-        "checkedPackage": "auto_orientation",
-        "soFiles": []
-      },
-      "android": {
-        "checkedPackage": "auto_orientation",
-        "compileSdk": "31",
-        "agp": "4.1.3",
-        "ndk": null
-      },
-      "errors": [],
-      "search": [
-        "no-swiftpm"
-      ]
-    },
-    {
       "name": "caf_sdk",
       "version": "2.6.0",
       "published": "2026-10-26T20:48:15.055463Z",
-      "downloadCount30Days": 13912,
+      "downloadCount30Days": 14375,
       "likeCount": 1,
       "swiftpm": {
         "tag": false,
@@ -4304,28 +4275,86 @@
       ]
     },
     {
-      "name": "contacts_service_plus",
-      "version": "0.0.3",
-      "published": "2026-04-08T02:40:52.043966Z",
-      "downloadCount30Days": 13888,
-      "likeCount": 18,
+      "name": "auto_orientation",
+      "version": "2.3.1",
+      "published": "2023-05-02T11:53:04.608996Z",
+      "downloadCount30Days": 14239,
+      "likeCount": 88,
       "swiftpm": {
         "tag": false,
         "archive": false,
         "agrees": true,
-        "checkedPackage": "contacts_service_plus",
+        "checkedPackage": "auto_orientation",
         "nativeIos": true,
         "reason": null
       },
       "alignment": {
-        "checkedPackage": "contacts_service_plus",
+        "checkedPackage": "auto_orientation",
         "soFiles": []
       },
       "android": {
-        "checkedPackage": "contacts_service_plus",
-        "compileSdk": "34",
-        "agp": "8.4.0",
+        "checkedPackage": "auto_orientation",
+        "compileSdk": "31",
+        "agp": "4.1.3",
         "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
+      "name": "system_settings_2",
+      "version": "3.0.2",
+      "published": "2026-01-14T03:36:00.968624Z",
+      "downloadCount30Days": 14172,
+      "likeCount": 2,
+      "swiftpm": {
+        "tag": false,
+        "archive": false,
+        "agrees": true,
+        "checkedPackage": "system_settings_2",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "system_settings_2",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "system_settings_2",
+        "compileSdk": "34",
+        "agp": null,
+        "ndk": null
+      },
+      "errors": [],
+      "search": [
+        "no-swiftpm"
+      ]
+    },
+    {
+      "name": "whisper_ggml",
+      "version": "2.14.1",
+      "published": "2026-12-07T17:16:05.291568Z",
+      "downloadCount30Days": 13909,
+      "likeCount": 45,
+      "swiftpm": {
+        "tag": false,
+        "archive": true,
+        "agrees": false,
+        "checkedPackage": "whisper_ggml",
+        "nativeIos": true,
+        "reason": null
+      },
+      "alignment": {
+        "checkedPackage": "whisper_ggml",
+        "soFiles": []
+      },
+      "android": {
+        "checkedPackage": "whisper_ggml",
+        "compileSdk": "36",
+        "agp": "8.4.2",
+        "ndk": "29.0.13113456"
       },
       "errors": [],
       "search": [
